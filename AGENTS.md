@@ -142,6 +142,7 @@ und Footer folgen ihm bereits.
 | `SectionHeading`, `Eyebrow` | `components/section-heading.tsx` | Einstieg jeder Sektion |
 | `PosterList` | `components/poster-list.tsx` | 3–5 Begriffe mit großer Schrift und Nummer |
 | `MeetingCard` | `components/meeting-card.tsx` | Dunkles Band zur öffentlichen Sitzung |
+| `BufakBanner` | `components/bufak-banner.tsx` | Getöntes Band auf der Startseite: BuFaK 2027 in Halle, verlinkt auf `BUFAK_URL` |
 | `EventHeader`, `EventNotFound` | `components/events/event-header.tsx` | `PageHero` für Termine mit Status-Chips |
 | `SignupCard` | `components/events/signup-card.tsx` | Termin mit Platz-Balken und Anmelde-Button |
 | `EventStatus`, `LotteryNote` | `components/events/event-status.tsx` | Status-Badges, Hinweis zum Losverfahren |

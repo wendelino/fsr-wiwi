@@ -1,3 +1,4 @@
+import { BufakBanner } from "@/components/bufak-banner";
 import { HomeHero } from "@/components/home-hero";
 import { MeetingCard } from "@/components/meeting-card";
 import { Reveal, Stagger, StaggerItem } from "@/components/motion";
@@ -7,7 +8,7 @@ import { SectionHeading } from "@/components/section-heading";
 import { Button } from "@/components/ui/button";
 import { isErstiSeason } from "@/lib/ersti";
 import { pageMetadata, SITE_DESCRIPTION } from "@/lib/metadata";
-import { ALTKLAUSUREN_URL, BUFAK_URL, FUNDING_URL } from "@/lib/siteConfig";
+import { ALTKLAUSUREN_URL, FUNDING_URL } from "@/lib/siteConfig";
 import { getTranslation } from "@/locales/getTranslation";
 import {
   ArrowRight,
@@ -16,7 +17,6 @@ import {
   CalendarDays,
   FileText,
   Landmark,
-  Map as MapIcon,
   MessageCircle,
   User,
   Users,
@@ -95,13 +95,7 @@ export default async function Home() {
           <Tile href="/kalender" icon={CalendarDays} title="Kalender" text="Alle Termine des FSR" />
           <Tile href="/kontakt" icon={MessageCircle} title="Kontakt" text="Fragen, Ideen, Probleme? Schreib uns." />
           <Tile
-            href={BUFAK_URL}
-            external
-            icon={MapIcon}
-            title="BuFaK"
-            text="Alles zur Bundesfachschaftenkonferenz auf der eigenen Seite."
-          />
-          <Tile
+            className="col-span-2"
             href={FUNDING_URL}
             external
             icon={FileText}
@@ -110,6 +104,8 @@ export default async function Home() {
           />
         </Stagger>
       </section>
+
+      <BufakBanner />
 
       {/* Fachschaft */}
       <section className="grid gap-8 md:grid-cols-[2fr_3fr] md:gap-12">
